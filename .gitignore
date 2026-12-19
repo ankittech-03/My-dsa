@@ -5,3 +5,14 @@
 *.pdb
 .DS_Store
 Thumbs.db
+# Executable files
+*.exe
+*.out
+
+# Local testing files
+input.txt
+output.txt
+
+# Object files
+*.o
+*.obj
